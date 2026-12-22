@@ -1,0 +1,7 @@
+# SvelteKit with adapter-node on Figala: a standalone Node server. Every push deploys.
+"$schema" = "https://figala.dev/schema/figala.json"
+
+[services.web]
+primary = true
+start = "node build"
+health = "/health"
